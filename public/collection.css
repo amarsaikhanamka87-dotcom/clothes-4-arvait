@@ -1,0 +1,41 @@
+.collection { padding: 140px 6vw; background: var(--paper); }
+.collection-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 48px; flex-wrap: wrap; }
+.collection-head h2 em { font-style: italic; color: var(--burgundy); }
+.collection-filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.collection-filters button {
+  font-size: 11px; letter-spacing: .2em; text-transform: uppercase; padding: 10px 18px;
+  border: 1px solid var(--line); transition: all .25s;
+}
+.collection-filters button:hover { border-color: var(--ink); }
+.collection-filters button.is-active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.collection-index { list-style: none; border-top: 1px solid var(--ink); }
+.index-row[hidden] { display: none; }
+.index-link {
+  display: grid; grid-template-columns: 64px minmax(0, 1fr) 160px 40px; align-items: center;
+  padding: 22px 0; border-bottom: 1px solid var(--line); transition: padding .4s cubic-bezier(.2, .7, .2, 1), color .3s;
+}
+.index-number { font-family: var(--serif); font-style: italic; color: var(--gold); font-size: 18px; }
+.index-thumb { display: none; }
+.index-title { font-family: var(--serif); font-size: clamp(28px, 3.4vw, 52px); font-weight: 300; line-height: 1.1; }
+.index-category { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.index-arrow { font-size: 20px; opacity: 0; transform: translateX(-12px); transition: all .35s; justify-self: end; }
+.index-link:hover, .index-link:focus-visible { padding-left: 24px; color: var(--burgundy); }
+.index-link:hover .index-arrow, .index-link:focus-visible .index-arrow { opacity: 1; transform: none; }
+
+.collection-preview {
+  position: fixed; left: 0; top: 0; width: 240px; aspect-ratio: 4 / 5; z-index: 150; pointer-events: none;
+  opacity: 0; transition: opacity .3s ease; overflow: hidden; box-shadow: 0 30px 60px -20px rgba(22, 17, 14, .55);
+}
+.collection-preview.is-visible { opacity: 1; }
+
+@media (max-width: 900px) {
+  .collection { padding: 88px 16px; }
+  .index-link { grid-template-columns: 34px 64px minmax(0, 1fr) 20px; gap: 14px; padding: 14px 0; }
+  .index-thumb { display: block; aspect-ratio: 4 / 5; overflow: hidden; }
+  .index-category { display: none; }
+  .index-arrow { opacity: 1; transform: none; font-size: 16px; }
+  .index-title { font-size: 24px; }
+  .index-link:hover { padding-left: 0; }
+  .collection-preview { display: none; }
+}

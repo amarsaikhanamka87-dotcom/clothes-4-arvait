@@ -1,0 +1,648 @@
+{
+  "_about": "Дээл бүрийн баталгаатай мэдээлэл. looks.json-ыг өөрчлөхгүй, id-аар холбоно. status: confirmed = брэнд өөрөө caption-даа бичсэн; observed = зөвхөн зурагт харагдаж буй зүйл. Брэндийн тайлбарыг бие даан нягтлаагүй. Instagram caption бүрийн төгсгөлд байдаг 'Дөрвөн арвайт хадаг / Төвд хоолны гэр / Лам хувцас' гэсэн брэндийн гарын үсгийг хассан. presentation: tilt = нэг зургийг бүхлээр нь 2.5D хазайлгах; gallery = брэндийн жинхэнэ ойрын зургууд; spin = тойруулж авсан жинхэнэ кадрууд (байхгүй бол 360 гарахгүй).",
+  "sources": {
+    "post-DWD_7crGAtO": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DWD_7crGAtO/",
+      "date": "2026-03-19"
+    },
+    "post-DXBVbjRmAXd": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DXBVbjRmAXd/",
+      "date": "2026-04-11"
+    },
+    "post-DWIWh_2mC4T": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DWIWh_2mC4T/",
+      "date": "2026-03-20"
+    },
+    "post-DTymDm1gbCy": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DTymDm1gbCy/",
+      "date": "2026-01-21"
+    },
+    "post-DXQbLb9mFXo": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DXQbLb9mFXo/",
+      "date": "2026-04-17"
+    },
+    "post-DWLByP2iVxA": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DWLByP2iVxA/",
+      "date": "2026-03-21"
+    },
+    "post-DUUJAxXFVY2": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DUUJAxXFVY2/",
+      "date": "2026-02-03"
+    },
+    "post-DUM3lBOGBgt": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DUM3lBOGBgt/",
+      "date": "2026-01-31"
+    },
+    "post-DQfrKo5Elqx": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DQfrKo5Elqx/",
+      "date": "2025-10-31"
+    },
+    "post-DWYEc7QmF86": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DWYEc7QmF86/",
+      "date": "2026-03-26"
+    },
+    "post-DUoxDM_Cpyu": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DUoxDM_Cpyu/",
+      "date": "2026-02-11"
+    },
+    "post-DXTI1BQmLy9": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DXTI1BQmLy9/",
+      "date": "2026-04-18"
+    },
+    "post-DQqK9mYkvib": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DQqK9mYkvib/",
+      "date": "2025-11-04"
+    },
+    "post-DT1ybZgmPis": {
+      "type": "instagram-post",
+      "url": "https://www.instagram.com/p/DT1ybZgmPis/",
+      "date": "2026-01-22"
+    },
+    "reel-DTBuS0hEcQj": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/DTBuS0hEcQj/",
+      "date": "2026-01-02"
+    },
+    "reel-DTU9eJ2FQGG": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/DTU9eJ2FQGG/",
+      "date": "2026-01-10"
+    },
+    "reel-DTurSTcCSnS": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/DTurSTcCSnS/",
+      "date": "2026-01-20"
+    },
+    "reel-Dgrpx8mE9JT": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/Dgrpx8mE9JT/",
+      "date": "2026-12-08"
+    },
+    "reel-DWiOgIEj0NM": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/DWiOgIEj0NM/",
+      "date": "2026-03-30"
+    },
+    "reel-DW_JawaFdl8": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/DW_JawaFdl8/",
+      "date": "2026-04-11"
+    },
+    "reel-DTcuUdziJmR": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/DTcuUdziJmR/",
+      "date": "2026-01-13"
+    },
+    "reel-DUjiId0EYWV": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/DUjiId0EYWV/",
+      "date": "2026-02-09"
+    },
+    "reel-DUfAyk1jpfL": {
+      "type": "instagram-reel",
+      "url": "https://www.instagram.com/reel/DUfAyk1jpfL/",
+      "date": "2026-02-07"
+    }
+  },
+  "looks": {
+    "look-01": {
+      "captionSource": "post-DWD_7crGAtO",
+      "originalCaption": "Энэхүү дээлийн торгыг Сайн ноён хан Т. Намнансүрэнгуайн хэрэглэж байсан дээлийн торгоос санаа авч урласан болно.",
+      "credits": {
+        "model": "Bayartsogt Enkhtur",
+        "photo": "Sandagdorj Batsuuri",
+        "collaboration": "MAD SUEY Records"
+      },
+      "details": [
+        {
+          "kind": "material",
+          "status": "confirmed",
+          "text": "Торгон дээл.",
+          "source": "post-DWD_7crGAtO"
+        },
+        {
+          "kind": "inspiration",
+          "status": "confirmed",
+          "text": "Торгыг нь Сайн ноён хан Т. Намнансүрэнгийн хэрэглэж байсан дээлийн торгоос санаа авч урласан.",
+          "source": "post-DWD_7crGAtO"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Хар суурь дээр алтлаг дугуй хээтэй, шар бүстэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-02": {
+      "captionSource": "post-DXBVbjRmAXd",
+      "originalCaption": "Халх эхнэр хувцас, зүүсгэл, толгойн засал.\n\nХалх эхнэрийн зүүсгэл нь Монголын Халх ястны эмэгтэйчүүдийн уламжлалт гоёл чимэглэл бөгөөд тухайн эмэгтэйн нас, нийгмийн байр суурь, гэрлэсэн эсэхийг илтгэх чухал утгатай.\n\n\"Өв соёлын нарийн судалгаанаас төрсөн тансаг хийц.\"",
+      "brandName": "Халх эхнэр хувцас, зүүсгэл, толгойн засал",
+      "credits": {},
+      "details": [
+        {
+          "kind": "region",
+          "status": "confirmed",
+          "text": "Халх ястны эмэгтэйчүүдийн уламжлалт хувцас, зүүсгэл, толгойн засал.",
+          "source": "post-DXBVbjRmAXd"
+        },
+        {
+          "kind": "cultural",
+          "status": "confirmed",
+          "text": "Халх эхнэрийн зүүсгэл нь тухайн эмэгтэйн нас, нийгмийн байр суурь, гэрлэсэн эсэхийг илтгэдэг.",
+          "source": "post-DXBVbjRmAXd"
+        },
+        {
+          "kind": "craftsmanship",
+          "status": "confirmed",
+          "text": "Өв соёлын нарийн судалгаанаас төрсөн тансаг хийц.",
+          "source": "post-DXBVbjRmAXd"
+        }
+      ],
+      "relatedResearch": [
+        {
+          "source": "reel-DWiOgIEj0NM",
+          "text": "Зуу гаруй жилийн настай халх эхнэр дээлийн ажиглан судлагаа. Энэ хувцас биш, судалгааны эх сурвалж."
+        },
+        {
+          "source": "reel-DW_JawaFdl8",
+          "text": "Зуу гаран жилийн настай халх эхнэр дээл."
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "ornament-meaning"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-03": {
+      "captionSource": "post-DWIWh_2mC4T",
+      "originalCaption": "“Бид өнгөрснөө өвлөж, ирээдүйгээ бүтээдэг.”\nMAD SUEY Records & Дөрвөн арвайт брэнд\n\nB.Tamir",
+      "credits": {
+        "model": "B.Tamir",
+        "collaboration": "MAD SUEY Records"
+      },
+      "details": [
+        {
+          "kind": "quote",
+          "status": "confirmed",
+          "text": "“Бид өнгөрснөө өвлөж, ирээдүйгээ бүтээдэг.”",
+          "source": "post-DWIWh_2mC4T"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Хөх өнгийн гялгар даавуун дээл, улаан бүстэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true,
+        "gallery": [
+          {
+            "image": "images/details/look-03-detail-belt.jpg",
+            "source": "post-DWIWh_2mC4T",
+            "alt": "Хөх торгон дээлийн ханцуй, бүсний мөнгөн чимэглэл ойроос",
+            "caption": "Ханцуйн дотор талын луутай хээ, бүснээс унжсан мөнгөн чимэглэл.",
+            "status": "observed"
+          }
+        ]
+      }
+    },
+    "look-04": {
+      "captionSource": "post-DTymDm1gbCy",
+      "originalCaption": "Хүрээ гангачуул\nKhuree gangachuud\n\nЦагийн уртад мартагдаагүй “Цагаан сар”-ын Янжиндулам\n\n“Цагаан сарын шинийн нэгэн\nБолоод ирэвээ дээ хө\nЦагаан эсгий гаднаа дэвсээд\nТэнгэр бурхандаа мөргөлөө дөө хө хө\nЦарайлаг төрсөн Янжиндуламдаа\nСанасныгаа хэлэвэл дээ хө хө ай хө\nЦагаан гурилын суумайг жигнэсэн чиг\nАмт нь үгүй болно доо хө хө хө хө” хэмээх ардын сайхан дууг сонсох бүрийд эрт цагийн хүрээний хөөрхөн хүүхэн сэтгэлд ургана. Энэхүү дуунд дуулагдан буй Янжиндулам нь бодит хүн байсан ба хүрээ гангачуудын нэг байсан гэдэг. #сору",
+      "credits": {},
+      "details": [
+        {
+          "kind": "story",
+          "status": "confirmed",
+          "text": "“Цагаан сар” ардын дуунд дуулагддаг Янжиндулам бодит хүн байсан бөгөөд хүрээ гангачуудын нэг байсан гэдэг. Энэ дээлийг эрт цагийн хүрээний бүсгүйн дүр төрхтэй холбон танилцуулсан.",
+          "source": "post-DTymDm1gbCy"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Нил ягаан гялгар даавуун дээр том дугуй хээтэй, цэнхэр бүстэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [
+        {
+          "source": "reel-DTU9eJ2FQGG",
+          "reason": "“Хийморьтой торго”-ны нил ягаан дугуй хээ энэ дээлийнхтэй төстэй. Зөвхөн нүдээр харьцуулсан, батлагдаагүй."
+        }
+      ],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-05": {
+      "captionSource": "post-DXQbLb9mFXo",
+      "originalCaption": "Хүмүүний 13-ны жилийн дом засал.\n\nБитүүний үдэш хүзүү дэрлүүлэн хонуулж, хаврын сард багтаан бүрэн дүүрэн хувцас бэлдэж өгнө. Банзрагч, додигалсан уншуулах.\n13-ны жил орох үед хүүхдийн шилжилтийн нас эхлэх ба ирээдүйд хэрхэн амьдрах зам энэ үеэс чухал хамааралтай хэмээн үзэж ухаанаар тэтгэж, өмсөх зүйх, эдээр арвин явахыг бэлгэдэн бүрэн хувцас хийж өгдөг уламжлалтай.\nДээл, хувцсыг урлуулахдаа урлаачын билэг чанарыг анхааран харах мөн үйл бүтэх сайн өдөр зэргийг сонгон бүтээлгэж, сүлд, амин гарагт нь бэлэглэж өмсгөх, асаах ёсыг үйлдэнэ.\nХүүхдийн бие нь цаг минутаар өсөж хувцас нь олон жил эдлэж амжихгүй жижигддэг ч энэ л хором мөч, зураглал ахиж ирэхгүй юм.\nХарин багадаж жижигдсэн хувцас хожимоо үр хүүхдэд нь нандин өв болно.",
+      "credits": {},
+      "details": [
+        {
+          "kind": "tradition",
+          "status": "confirmed",
+          "text": "13 нас ороход хүүхдийн шилжилтийн нас эхэлдэг гэж үзэж, ухаанаар тэтгэж, өмсөх зүйх, эдээр арвин явахыг бэлгэдэн бүрэн хувцас хийж өгдөг уламжлалтай.",
+          "source": "post-DXQbLb9mFXo"
+        },
+        {
+          "kind": "tradition",
+          "status": "confirmed",
+          "text": "Битүүний үдэш хүзүү дэрлүүлэн хонуулж, хаврын сард багтаан бүрэн хувцас бэлддэг.",
+          "source": "post-DXQbLb9mFXo"
+        },
+        {
+          "kind": "craftsmanship",
+          "status": "confirmed",
+          "text": "Урлаачийн билэг чанар, үйл бүтэх сайн өдрийг сонгон бүтээлгэж, сүлд, амин гарагт нь өмсгөдөг.",
+          "source": "post-DXQbLb9mFXo"
+        },
+        {
+          "kind": "heritage",
+          "status": "confirmed",
+          "text": "Багадаж жижигдсэн хувцас хожим үр хүүхдэд нь нандин өв болно.",
+          "source": "post-DXQbLb9mFXo"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Улбар шар дээл, ногоон хээтэй хантааз, цэнхэр ханцуйн эмжээртэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "ornament-meaning"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-06": {
+      "captionSource": "post-DWLByP2iVxA",
+      "originalCaption": "\"Манай залуусын flex нь үндэсний өв соёл болсон\"\n@madsueyrecords & @durvun_arvait_brand",
+      "credits": {
+        "collaboration": "MAD SUEY Records"
+      },
+      "details": [
+        {
+          "kind": "quote",
+          "status": "confirmed",
+          "text": "“Манай залуусын flex нь үндэсний өв соёл болсон.”",
+          "source": "post-DWLByP2iVxA"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Улаан хүрэн дээл, цэнхэр ханцуйн эмжээртэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-07": {
+      "captionSource": "post-DUUJAxXFVY2",
+      "originalCaption": "Хатуу өвөл харьж, урин хавар айсуй\nХамаг бэрхшээл үлдэж, угтах баяр айсуй\nБуурал жил улирч, буянт жил морилох нь\nӨвгөн жил харьж, өлзийт жил золгох нь\nДорнын зурхайгаар мөрөө гаргаж\nДолоон бурхандаа дээжээ өргөж\nДээдэс өвгөддөө хүндэтгэн золгож\nДэлгэр сайхан сэтгэлтэй\nДээл бүсэн гоёлтой\nДэлхий тэнийм баясгалантай\nДээдэс нялхаст бэлэгтэй\nХоймортоо нарны бурхадтай\nХажуудаа насны бурхантай\nЭрүүл энх саруул сайхан\nСар шинэдээ сайхан шинэлээрэй",
+      "credits": {
+        "photo": "Sandagdorj Batsuuri"
+      },
+      "details": [
+        {
+          "kind": "occasion",
+          "status": "confirmed",
+          "text": "Цагаан сарын мэндчилгээтэй хамт танилцуулсан: “Дээл бүсэн гоёлтой … Сар шинэдээ сайхан шинэлээрэй.”",
+          "source": "post-DUUJAxXFVY2"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Шүрэн ягаан гялгар даавуун дээр том дугуй хээтэй, цэнхэр бүстэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [
+        {
+          "source": "reel-DTurSTcCSnS",
+          "reason": "“Гал морин жилийг угтсан шинэ торго”-ны ягаан дугуй хээ төстэй. Тайлбар нь ярианд байгаа тул сонсож чадаагүй. Батлагдаагүй."
+        }
+      ],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-08": {
+      "captionSource": "post-DUM3lBOGBgt",
+      "originalCaption": "Халиу хилэн малгайг духдуулж\nХос луут торгон дээл асаав\nХамба хилэн хүрмийг соёрхож\nХоншоор ээтэн гутлаа жийвээ.",
+      "credits": {
+        "model": "Bayartsogt Enkhtur",
+        "photo": "Sandagdorj Batsuuri"
+      },
+      "details": [
+        {
+          "kind": "poem",
+          "status": "confirmed",
+          "text": "Caption-д шүлгээр: халиу хилэн малгай, хос луут торгон дээл, хамба хилэн хүрэм, хоншоор ээтэн гутал.",
+          "source": "post-DUM3lBOGBgt"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Хар хөх хүрэм нил ягаан хээтэй дээлэн дээр өмсөгдсөн, улаан эмжээр, цэнхэр ханцуйтай.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [
+        {
+          "source": "post-DUM3lBOGBgt",
+          "reason": "Шүлэгт дурдсан эдлэлүүд (хилэн хүрэм, луут торгон дээл) энэ хувцасны материал мөн эсэхийг брэндээр баталгаажуулах."
+        }
+      ],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-09": {
+      "captionSource": "post-DQfrKo5Elqx",
+      "originalCaption": "Монгол хувцас Монгол ухаан.\n\nМонгол хувцасны намба төгөлдөр байдал нь гадны биеийн явдлыг засч улмаар дотоод сэтгэлд нөлөөлж төлөв төвшин, буурь суурьтай нэгнийг цогцлоох гүн ухаан юм.",
+      "credits": {},
+      "details": [
+        {
+          "kind": "philosophy",
+          "status": "confirmed",
+          "text": "Монгол хувцасны намба төгөлдөр байдал нь гадны биеийн явдлыг засч, дотоод сэтгэлд нөлөөлж, төлөв төвшин, буурь суурьтай хүнийг цогцлоох гүн ухаан юм.",
+          "source": "post-DQfrKo5Elqx"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Ногоон гялгар даавуун хүүхдийн дээл, цэнхэр ханцуйн эмжээртэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-10": {
+      "captionSource": "post-DWYEc7QmF86",
+      "originalCaption": "Хүрээ гангачууд - Их хотын залуус\n\nmadsueyrecords - #Durvun_Arvait",
+      "credits": {
+        "collaboration": "MAD SUEY Records"
+      },
+      "details": [
+        {
+          "kind": "story",
+          "status": "confirmed",
+          "text": "“Хүрээ гангачууд — Их хотын залуус” цувралын нэг.",
+          "source": "post-DWYEc7QmF86"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Бор хүрэн хээтэй даавуун дээл, ногоон бүс, цэнхэр ханцуйн эмжээр, бүсэнд зүүсэн хэт хутга.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-11": {
+      "captionSource": "post-DUoxDM_Cpyu",
+      "originalCaption": "Тусгаар тогтнол.\n\nХүж дурдан бүсний\nТашаа дарах нугалаан дээр\nХүрэл манан хөөрөгний\nДаалин дарах наргиан дээр\nХүүшийн сүүдэр буусан\nУулын гацаа бууцан дээр\nХүннү дээдсийн тамгалсан\nУлбаа гархин буурин дээр\nТусгаар тогтнол чамайг\nТунхаглан бичнэ би!...",
+      "credits": {
+        "model": "tamirbatulzii",
+        "photo": "sandag_photographer"
+      },
+      "details": [
+        {
+          "kind": "poem",
+          "status": "confirmed",
+          "text": "“Тусгаар тогтнол” шүлгийн хамт танилцуулсан: “Хүж дурдан бүсний / Ташаа дарах нугалаан дээр …”",
+          "source": "post-DUoxDM_Cpyu"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Цэнхэр гялгар даавуун дээл, улаан бүс, улаан энгэрийн эмжээртэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-12": {
+      "captionSource": "post-DXTI1BQmLy9",
+      "originalCaption": "Хүмүүний 13-ны жилийн дом засал. (look-05-ийн caption-тай ижил текст)",
+      "sameCaptionAs": "look-05",
+      "credits": {},
+      "details": [
+        {
+          "kind": "tradition",
+          "status": "confirmed",
+          "text": "13 нас ороход бүрэн хувцас хийж өгдөг уламжлалын хүрээнд танилцуулсан.",
+          "source": "post-DXTI1BQmLy9"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Хөх гялгар даавуун хүүхдийн дээл, цэнхэр ханцуйн эмжээр, шар бүстэй.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-13": {
+      "captionSource": "post-DQqK9mYkvib",
+      "originalCaption": "Монгол эрийн нэгээхэн чанар.\n\nМонгол эр хүн болгон хутга зүүж явах хэдий ч хоёр хүн хоорондоо маргалдаад зүүсэн хутгандаа гар хүрэх тохиолдол ер гарахгүй эв эеийг хичээдэг уужуу зантай талаар гадны жуулчид олонтаа өгүүлж байв.",
+      "credits": {
+        "model": "sandag_photographer",
+        "photo": "sandag_photographer"
+      },
+      "details": [
+        {
+          "kind": "cultural",
+          "status": "confirmed",
+          "text": "Монгол эр хүн бүр хутга зүүж явдаг ч маргаан гарахад хутгандаа гар хүрдэггүй, эв эеийг эрхэмлэдэг уужуу зантай гэж гадны жуулчид олонтаа өгүүлж байжээ.",
+          "source": "post-DQqK9mYkvib"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Хүрэн дээл, цэнхэр ханцуйн эмжээр, бүсэнд хутга зүүсэн.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    },
+    "look-14": {
+      "captionSource": "post-DT1ybZgmPis",
+      "originalCaption": "Хүрээ гангачууд.\nKhuree gangachuud.\n\nТэд юутай ч нүүр тулахад бэлэн мохошгүй зоригтой авч эр зоригтоо эрдсэн мунхаг нэгэн бус, алив аюул тохиолдоход гагцхүү чадах бүхнээ уужуу тайвнаар дайчлахын зэрэгцээ хэр тааруухан хайр энхрийллээ ч үл мартах нь түүх бидэнд өгүүлдэг Чингис хааны тэр л мөн чанар буюу.\n\nОСКАР МАМЕН тэмдэглэл...",
+      "credits": {
+        "model": "Todoo",
+        "photo": "sandag_photographer"
+      },
+      "details": [
+        {
+          "kind": "story",
+          "status": "confirmed",
+          "text": "Оскар Мамены тэмдэглэлээс: мохошгүй зоригтой атлаа эр зоригтоо эрдээгүй, аюул тохиолдоход уужуу тайвнаар чадах бүхнээ дайчлахын зэрэгцээ хайр энэрлээ ч мартдаггүй мөн чанар.",
+          "source": "post-DT1ybZgmPis"
+        },
+        {
+          "kind": "appearance",
+          "status": "observed",
+          "text": "Хар хөх хүрэм улаан эмжээр, цэнхэр ханцуйтай, үслэг малгайтай; доор нь хүрэн хээтэй дээл.",
+          "source": "image"
+        }
+      ],
+      "unconfirmedLeads": [
+        {
+          "source": "reel-Dgrpx8mE9JT",
+          "reason": "“Тэрмэн дээл” Reel-д ижил төстэй хар хөх, улаан эмжээртэй хувцас өөр хүн өмссөн. Ижил хувцас эсэх нь батлагдаагүй."
+        }
+      ],
+      "missing": [
+        "material",
+        "craftsmanship",
+        "ornament-meaning",
+        "region"
+      ],
+      "presentation": {
+        "tilt": true
+      }
+    }
+  },
+  "generalKnowledge": [
+    {
+      "topic": "Хийморьтой торго",
+      "status": "confirmed",
+      "source": "reel-DTU9eJ2FQGG",
+      "text": "Гал морь жилд зориулан гаргасан торго. Хээний төвд таван нүдэн, дөрвөн арвай хээ, түүнийг тойрон хүслийг хангах эрдэнэ үүрсэн зургаан хийморь, гадуур нь хамар угалз, түүний гадуур таван нүдэн хэлхээс, хооронд нь түмэн наст хээ."
+    },
+    {
+      "topic": "Тэрэм",
+      "status": "confirmed",
+      "source": "reel-Dgrpx8mE9JT",
+      "text": "Монгол, Төвдийн уламжлалт гар урлалтай холбогдох, ноосон ширхэгээр нэхэж хийдэг тэрэм нь Монголын түүхэн хувцасны хэрэглээнд тэмдэглэгдэн үлдсэн өвөрмөц материал. “Хүрэн тэрмэн тэрлэг” гэж дуунд ч мөнхөрчээ."
+    },
+    {
+      "topic": "Дээл бүслэх",
+      "status": "confirmed",
+      "source": "reel-DTcuUdziJmR",
+      "text": "Дээлийг ар нуруу, бөөр, элэг гэдсийг даарахаас хамгаалан бүслэнэ. Бүс нь олон цагаар суух, морь унахад биеийн түшиг болж, даалин, хэт хутга зүүхэд чухал. Зөв бүслэсэн дээл бие галбирыг зөв харагдуулна. “Бүс чанга бол бие чанга.”"
+    },
+    {
+      "topic": "Дээлийн товч",
+      "status": "confirmed",
+      "source": "reel-DUjiId0EYWV",
+      "text": "Шангийн цоохор, дун лавай, ембүү."
+    }
+  ],
+  "needsAudioOrTranscript": [
+    "reel-DTurSTcCSnS",
+    "reel-DUfAyk1jpfL",
+    "reel-DTU9eJ2FQGG"
+  ]
+}

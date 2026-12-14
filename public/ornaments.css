@@ -1,0 +1,40 @@
+/* Mongolian ornament vocabulary used across the site:
+   - алхан хээ (hammer pattern): a running fret with hammer heads, drawn as an SVG tile
+   - өлзий: the brand's own knot seal (images/logo.jpg)
+   - босоо монгол бичиг: vertical Mongolian script, set in Noto Sans Mongolian */
+
+:root {
+  --alkhan: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='18' viewBox='0 0 32 18' fill='none' stroke='%23b08d57' stroke-width='1.4' stroke-linecap='square'%3E%3Cpath d='M0 1h32M0 17h32M0 4h8v10h16V4h8M0 4v6M32 4v6M-3 10h6M29 10h6M16 14V8M13 8h6'/%3E%3C/svg%3E");
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+.ornament-band { height: 18px; background: var(--alkhan) repeat-x left center / 32px 18px; }
+.ornament-band.is-moving { animation: alkhan-drift 40s linear infinite; }
+@keyframes alkhan-drift { to { background-position: 320px center; } }
+
+.ornament-divider { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 0 auto 28px; max-width: 280px; }
+.ornament-divider::before, .ornament-divider::after { content: ''; flex: 1; height: 1px; background: var(--gold-soft); }
+.ornament-divider img { width: 30px; height: 30px; border-radius: 50%; }
+
+.ornament-frame { position: relative; }
+.ornament-frame::before {
+  content: ''; position: absolute; inset: -14px; pointer-events: none;
+  border: 1px solid var(--gold-soft); outline: 1px solid var(--gold-soft); outline-offset: -6px;
+}
+
+.mongol-script {
+  font-family: var(--mongol); writing-mode: vertical-lr; letter-spacing: .08em;
+  color: var(--gold); line-height: 1;
+}
+
+.grain { position: relative; isolation: isolate; }
+.grain::after {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: var(--grain); opacity: .08; mix-blend-mode: multiply;
+}
+
+.section-index { font-family: var(--serif); font-style: italic; color: var(--gold); font-size: 15px; letter-spacing: .1em; margin-bottom: 14px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ornament-band.is-moving { animation: none; }
+}
