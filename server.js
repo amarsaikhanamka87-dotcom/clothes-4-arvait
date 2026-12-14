@@ -45,7 +45,7 @@ function publicPresentation(presentation, sources) {
 }
 
 // Only verified material reaches the page: unconfirmed leads and research notes stay in the data file.
-function publicStory(entry, sources, looks) {
+function publicStory(entry, sources, looks, researchSources = {}) {
   if (!entry) return null;
   const withSource = (detail) => ({ ...detail, sourceUrl: sources[detail.source]?.url ?? null });
   const caption = sources[entry.captionSource];
@@ -56,8 +56,19 @@ function publicStory(entry, sources, looks) {
     captionDate: caption?.date ?? null,
     credits: entry.credits ?? {},
     details: entry.details.filter((detail) => detail.status === 'confirmed' || detail.status === 'observed').map(withSource),
+    history: publicHistory(entry.history, researchSources),
     presentation: publicPresentation(entry.presentation, sources),
   };
+}
+
+// Researched background from open sources; every paragraph keeps the pages it came from.
+function publicHistory(history, researchSources) {
+  if (!history) return [];
+  return history.map((item) => ({
+    heading: item.heading,
+    text: item.text,
+    sources: item.sources.map((id) => researchSources[id]).filter(Boolean),
+  }));
 }
 
 app.get('/api/looks/:id', async (req, res) => {
@@ -67,7 +78,7 @@ app.get('/api/looks/:id', async (req, res) => {
     const [brand, looks, lookDetails] = await Promise.all([readJson('brand.json'), readJson('looks.json'), readJson('look-details.json')]);
     const index = looks.findIndex((look) => look.id === parsedId.data);
     if (index === -1) return res.status(404).json({ error: 'Ийм хувцас олдсонгүй.' });
-    const story = publicStory(lookDetails.looks[parsedId.data], lookDetails.sources, looks);
+    const story = publicStory(lookDetails.looks[parsedId.data], lookDetails.sources, looks, lookDetails.researchSources);
     res.json({ brand, look: looks[index], story, position: index + 1, total: looks.length, ...findNeighbours(looks, index) });
   } catch {
     res.status(500).json({ error: 'Мэдээлэл ачаалж чадсангүй. Дахин оролдоно уу.' });

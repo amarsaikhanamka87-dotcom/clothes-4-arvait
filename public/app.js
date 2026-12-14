@@ -1,8 +1,10 @@
 import { renderSiteChrome, setupMotion } from "./chrome.js";
 import { renderLookList, renderInsta } from "./render.js";
 import { setupRunway } from "./runway.js";
+import { setupRunwayScene } from "./runway-scene.js";
 import { renderCollection } from "./collection.js";
 import { setupBag, addToBag } from "./bag.js";
+import { setupFinder } from "./finder.js";
 
 const CHILD_CATEGORY = "Хүүхэд";
 const lookList = document.querySelector("[data-look-list]");
@@ -34,6 +36,10 @@ function startRunway(adultLooks) {
     (index) => runway?.scrollToLook(index),
     addToBag,
   );
+  setupRunwayScene({
+    stage: document.querySelector(".stage"),
+    section: document.querySelector("[data-runway]"),
+  });
   runway = setupRunway({
     section: document.querySelector("[data-runway]"),
     lineup: document.querySelector("[data-lineup]"),
@@ -62,6 +68,7 @@ async function start() {
       filterGroup: document.querySelector("[data-filters]"),
       looks,
     });
+    setupFinder({ section: document.querySelector("#finder"), looks });
     renderInsta(document.querySelector("[data-insta]"), looks.slice(0, 5));
   } catch {
     fillText(

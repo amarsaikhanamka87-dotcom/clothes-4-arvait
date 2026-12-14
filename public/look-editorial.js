@@ -1,6 +1,7 @@
 import { assetUrl, formatPrice } from './render.js';
 import { escapeHtml, pagerAndRelated } from './look-parts.js';
 import { frameUrls } from './spin.js';
+import { historySection } from './look-history.js';
 
 // Editorial detail layout: sticky photograph, verified story beside it.
 const KIND_LABELS = {
@@ -140,6 +141,7 @@ export function renderEditorialLook(page, { look, story, position, total, previo
         </header>
         ${gallerySection(presentation.gallery)}
         ${confirmedSection(notes)}
+        ${historySection(safeStory.history ?? [])}
         ${observedSection(observed)}
         ${captionSection(safeStory)}
       </div>

@@ -1,8 +1,11 @@
 .hero { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); min-height: min(calc(100vh - 66px), 980px); background: var(--paper); }
-.hero-copy { display: flex; align-items: center; gap: 5vw; padding: 64px 88px 64px 4vw; }
+.hero-copy {
+  display: flex; align-items: center; gap: 5vw; padding: 64px 88px 64px 4vw;
+  background: linear-gradient(rgba(244, 237, 225, .72), rgba(244, 237, 225, .72)), url("/images/hero-pattern.jpg") repeat center / 320px 320px;
+}
 .hero-script { font-size: 30px; height: 300px; flex: none; }
-.hero h1 { font-size: clamp(52px, 6.6vw, 116px); letter-spacing: -.01em; margin-bottom: 28px; }
-.hero h1 em { font-style: italic; color: var(--burgundy); }
+.hero h1 { font-family: "Playfair", var(--serif); font-weight: 500; font-size: clamp(38px, 4.2vw, 72px); line-height: 1.12; letter-spacing: -.015em; margin-bottom: 28px; }
+.hero h1 em { font-style: italic; font-weight: 400; color: var(--burgundy); }
 .hero-sub { font-family: var(--serif); font-style: italic; font-size: 24px; color: var(--muted); margin-bottom: 44px; max-width: 420px; }
 .hero-actions { display: flex; align-items: center; gap: 32px; }
 .hero-media { position: relative; overflow: hidden; }

@@ -8,7 +8,7 @@ const headerMarkup = `
   <header class="topbar" data-topbar>
     <a class="logo" href="/"><img src="/images/logo.jpg" alt=""><span>DURVUN ARVAIT</span></a>
     <nav class="main-nav" aria-label="Үндсэн цэс">
-      <a href="/#runway">Runway</a><a href="/#queens">Хатдын хувцас</a><a href="/#collection">Цуглуулга</a><a href="/#huree">Hüree Party</a><a href="/#urguu">Өргөө</a>
+      <a href="/#runway">Runway</a><a href="/#queens">Хатдын хувцас</a><a href="/#collection">Цуглуулга</a><a href="/#finder">Дээл сонгох</a><a href="/#huree">Hüree Party</a><a href="/#urguu">Өргөө</a>
     </nav>
     <div class="topbar-right">
       <a href="${INSTAGRAM_BRAND}" target="_blank" rel="noopener">Instagram</a>
@@ -28,7 +28,7 @@ const footerMarkup = `
       <p class="mongol-script footer-script" lang="mn-Mong" aria-hidden="true">ᠮᠣᠩᠭᠣᠯ ᠳᠡᠪᠡᠯ</p>
       <nav class="footer-col" aria-label="Footer цэс">
         <p class="footer-label">Цэс</p>
-        <a href="/#runway">Runway</a><a href="/#queens">Хатдын хувцас</a><a href="/#collection">Цуглуулга</a><a href="/#huree">Hüree Party</a><a href="/#cafe">Кафе</a>
+        <a href="/#runway">Runway</a><a href="/#queens">Хатдын хувцас</a><a href="/#collection">Цуглуулга</a><a href="/#finder">Дээл сонгох</a><a href="/#huree">Hüree Party</a>
       </nav>
       <div class="footer-col">
         <p class="footer-label">Холбоо барих</p>

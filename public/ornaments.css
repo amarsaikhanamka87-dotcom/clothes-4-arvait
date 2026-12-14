@@ -1,6 +1,6 @@
 /* Mongolian ornament vocabulary used across the site:
    - алхан хээ (hammer pattern): a running fret with hammer heads, drawn as an SVG tile
-   - өлзий: the brand's own knot seal (images/logo.jpg)
+   - өлзий: the brand's own knot seal (images/logo.jpg); the gold knot tile (images/ulzii.png) runs in the hero band
    - босоо монгол бичиг: vertical Mongolian script, set in Noto Sans Mongolian */
 
 :root {
@@ -11,6 +11,10 @@
 .ornament-band { height: 18px; background: var(--alkhan) repeat-x left center / 32px 18px; }
 .ornament-band.is-moving { animation: alkhan-drift 40s linear infinite; }
 @keyframes alkhan-drift { to { background-position: 320px center; } }
+
+.ornament-band.is-ulzii { height: 28px; background: url("/images/ulzii.png") repeat-x left center / 60px 28px; }
+.ornament-band.is-ulzii.is-moving { animation: ulzii-drift 72s linear infinite; }
+@keyframes ulzii-drift { to { background-position: 600px center; } }
 
 .ornament-divider { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 0 auto 28px; max-width: 280px; }
 .ornament-divider::before, .ornament-divider::after { content: ''; flex: 1; height: 1px; background: var(--gold-soft); }
@@ -37,4 +41,5 @@
 
 @media (prefers-reduced-motion: reduce) {
   .ornament-band.is-moving { animation: none; }
+  .ornament-band.is-ulzii.is-moving { animation: none; }
 }

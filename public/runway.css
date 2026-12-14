@@ -20,10 +20,8 @@
 .runway-figure {
   position: absolute; left: 62%; bottom: 4%; height: 86%; aspect-ratio: 4 / 5;
   transform-origin: 50% 100%; will-change: transform, opacity, filter; cursor: pointer;
-  -webkit-mask-image: radial-gradient(ellipse 46% 56% at 50% 50%, #000 58%, transparent 100%);
-  mask-image: radial-gradient(ellipse 46% 56% at 50% 50%, #000 58%, transparent 100%);
 }
-.runway-figure img { object-fit: cover; object-position: 50% 30%; }
+.runway-figure img { object-fit: contain; object-position: 50% 100%; }
 
 .stage-footer { position: absolute; left: 40px; right: 40px; bottom: 32px; display: flex; align-items: end; gap: 24px; z-index: 50; }
 .look-number { font-family: var(--serif); font-size: 40px; letter-spacing: .18em; }

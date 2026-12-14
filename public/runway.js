@@ -29,6 +29,15 @@ function figureStyle(distance, stageWidth) {
   };
 }
 
+// The stage shows background-free cutouts (images/runway-cut/*.webp); fall back to the original photo if one is missing.
+function useCutout(image, look) {
+  const match = look.image.match(/runway\/(look-\d+)\.jpg$/);
+  if (!match) return;
+  const original = image.src;
+  image.addEventListener('error', () => { image.src = original; }, { once: true });
+  image.src = `/images/runway-cut/${match[1]}.webp`;
+}
+
 export function setupRunway({ section, lineup, list, looks, onActiveChange }) {
   const lastIndex = looks.length - 1;
   section.style.setProperty('--look-count', looks.length);
@@ -37,6 +46,7 @@ export function setupRunway({ section, lineup, list, looks, onActiveChange }) {
     const figure = document.createElement('div');
     figure.className = 'runway-figure';
     const image = createMedia(look);
+    useCutout(image, look);
     image.loading = index < 4 ? 'eager' : 'lazy';
     figure.append(image);
     figure.addEventListener('click', () => {

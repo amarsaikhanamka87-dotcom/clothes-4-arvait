@@ -7,12 +7,14 @@
   <meta name="description" content="Дөрвөн Арвайт — Монгол хувцасны брэнд. Өв соёлоос ургасан загвар.">
   <link rel="icon" href="/images/logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Noto+Sans+Mongolian&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&family=Playfair:ital,opsz,wght@0,5..1200,500;1,5..1200,400&family=Noto+Sans+Mongolian&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/ornaments.css">
   <link rel="stylesheet" href="/sections.css">
   <link rel="stylesheet" href="/runway.css">
+  <link rel="stylesheet" href="/runway-scene.css">
   <link rel="stylesheet" href="/collection.css">
+  <link rel="stylesheet" href="/finder.css">
   <link rel="stylesheet" href="/urguu.css">
   <link rel="stylesheet" href="/chrome.css">
 </head>
@@ -25,7 +27,7 @@
         <p class="mongol-script hero-script rise" lang="mn-Mong" aria-hidden="true">ᠮᠣᠩᠭᠣᠯ ᠳᠡᠪᠡᠯ</p>
         <div>
           <p class="eyebrow rise">Mongolian heritage — timeless fashion</p>
-          <h1 class="rise">Өв соёлоос<br><em>ургасан</em> загвар</h1>
+          <h1 class="rise">Бид өнгөрснөө <em>өвлөж</em>,<br>ирээдүйгээ бүтээдэг.</h1>
           <p class="hero-sub rise">Монгол дээлийн гоо сайхныг өнөөдөр өмсөх.</p>
           <div class="hero-actions rise">
             <a class="solid-button" href="#runway">Runway үзэх</a>
@@ -41,14 +43,14 @@
     </section>
 
     <div class="heritage-band" aria-hidden="true">
-      <div class="ornament-band is-moving"></div>
+      <div class="ornament-band is-ulzii is-moving"></div>
       <div class="marquee">
         <div class="marquee-track">
           <span>Дээл</span><span>✦</span><span>Хүрээ дээл</span><span>✦</span><span>Малгай</span><span>✦</span><span>Хадаг</span><span>✦</span><span>Өв соёл</span><span>✦</span>
           <span>Дээл</span><span>✦</span><span>Хүрээ дээл</span><span>✦</span><span>Малгай</span><span>✦</span><span>Хадаг</span><span>✦</span><span>Өв соёл</span><span>✦</span>
         </div>
       </div>
-      <div class="ornament-band is-moving"></div>
+      <div class="ornament-band is-ulzii is-moving"></div>
     </div>
 
     <section class="runway" id="runway" data-runway aria-label="Runway">
@@ -110,6 +112,58 @@
       <figure class="collection-preview" data-preview aria-hidden="true"><img alt=""></figure>
     </section>
 
+    <section class="finder" id="finder" aria-labelledby="finder-title">
+      <div class="section-head reveal">
+        <p class="eyebrow gold">Дээл сонгогч</p>
+        <h2 id="finder-title">Хэнд, ямар <em>баярт</em> вэ?</h2>
+        <p class="finder-intro">Хэнд зориулж, ямар баярт өмсөхөө сонгоод төрсөн оноо оруулбал жил, сүүдэр нас, тохирох болон харш өнгийг тань гаргаж, тохирох дээлийг санал болгоно.</p>
+      </div>
+      <div class="finder-body">
+        <form class="finder-form" data-finder-form>
+          <fieldset class="finder-step">
+            <legend>Хэнд зориулж</legend>
+            <div class="finder-options">
+              <label><input type="radio" name="who" value="self" checked><span>Өөртөө</span></label>
+              <label><input type="radio" name="who" value="couple"><span>Хос дээл</span></label>
+              <label><input type="radio" name="who" value="child"><span>Хүүхдэдээ</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="finder-step" data-show-for="self">
+            <legend>Хүйс</legend>
+            <div class="finder-options">
+              <label><input type="radio" name="gender" value="Эмэгтэй" checked><span>Эмэгтэй</span></label>
+              <label><input type="radio" name="gender" value="Эрэгтэй"><span>Эрэгтэй</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="finder-step">
+            <legend data-year-label>Төрсөн он</legend>
+            <div class="finder-years">
+              <label class="finder-year"><span data-first-label>Төрсөн он</span>
+                <input type="number" name="year" inputmode="numeric" min="1920" max="2026" placeholder="1995"></label>
+              <label class="finder-check"><input type="checkbox" name="early"><span>Цагаан сараас өмнө төрсөн</span></label>
+              <label class="finder-year" data-show-for="couple"><span>Хосын төрсөн он</span>
+                <input type="number" name="partnerYear" inputmode="numeric" min="1920" max="2026" placeholder="1997"></label>
+              <label class="finder-check" data-show-for="couple"><input type="checkbox" name="partnerEarly"><span>Цагаан сараас өмнө төрсөн</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="finder-step">
+            <legend>Баяр ёслол</legend>
+            <div class="finder-options" data-occasions></div>
+          </fieldset>
+          <fieldset class="finder-step">
+            <legend>Өнгө</legend>
+            <div class="finder-options finder-colors" data-colors></div>
+          </fieldset>
+        </form>
+        <div class="finder-results" aria-live="polite">
+          <div data-finder-readings></div>
+          <p class="finder-count" data-finder-count></p>
+          <div class="finder-grid" data-finder-grid></div>
+          <p class="finder-note">Өнгөний зөвлөмж нь таван махбодын тэтгэх, дарах харилцааны уламжлалт ойлголтод тулгуурласан ерөнхий мэдээлэл. Нарийн засал, өдөр сонголтыг зурхайч, ламаас лавлаарай.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="huree" id="huree">
       <img class="huree-poster reveal" src="/images/huree-party.jpg" alt="Hüree Party зурагт хуудас" loading="lazy">
       <div class="huree-copy reveal">
@@ -140,22 +194,6 @@
         <img class="reveal" src="/images/urguu/interior-hall.jpg" alt="Соёлын өргөөний танхим" loading="lazy">
         <img class="reveal" src="/images/urguu/interior-gallery.jpg" alt="Уран зургийн хана" loading="lazy">
         <img class="reveal" src="/images/huree-deel.jpg" alt="Хүрээ дээлтэй зочин" style="object-position:50% 42%" loading="lazy">
-      </div>
-    </section>
-
-    <section class="cafe" id="cafe">
-      <div class="section-head reveal">
-        <p class="section-index">VI</p>
-        <p class="eyebrow">Өргөөний кафе</p>
-        <h2>Цай, кофе, амттан</h2>
-      </div>
-      <div class="cafe-grid">
-        <figure class="reveal"><img src="/images/urguu/cafe-suutei-tsai.jpg" alt="" loading="lazy"><figcaption>Сүүтэй цай</figcaption></figure>
-        <figure class="reveal"><img src="/images/urguu/cafe-latte.jpg" alt="" loading="lazy"><figcaption>Латте ба бялуу</figcaption></figure>
-        <figure class="reveal"><img src="/images/urguu/cafe-tea.jpg" alt="" loading="lazy"><figcaption>Цай</figcaption></figure>
-        <figure class="reveal"><img src="/images/urguu/cafe-juice.jpg" alt="" loading="lazy"><figcaption>Жимсний ундаа</figcaption></figure>
-        <figure class="reveal"><img src="/images/urguu/cafe-shake.jpg" alt="" loading="lazy"><figcaption>Сэгсэрмэл</figcaption></figure>
-        <figure class="reveal"><img src="/images/urguu/cafe-milktea.jpg" alt="" loading="lazy"><figcaption>Цайны иж бүрдэл</figcaption></figure>
       </div>
     </section>
 
