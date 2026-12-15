@@ -1,0 +1,80 @@
+/* "Үүх түүх": хуучин нэвтэрхий толийн хуудас шиг шаргал цаасан дээр бичсэн брэндийн түүх. */
+.entry {
+  --parch: #ecdfc4;
+  --parch-deep: #d8c299;
+  --sepia: #3a2a1d;
+  --sepia-soft: #6f5a44;
+  --rule: rgba(58, 42, 29, .28);
+  position: relative; padding: 120px 4vw; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(176, 141, 87, .18), transparent 60%),
+    var(--umber);
+}
+.entry::before {
+  content: ''; position: absolute; inset: 0; opacity: .07; pointer-events: none;
+  background: url("/images/logo-emblem.png") center / 140px repeat; filter: grayscale(1) brightness(2);
+}
+.entry-shadow { position: relative; max-width: 1180px; margin: 0 auto; filter: drop-shadow(0 30px 40px rgba(0, 0, 0, .55)); }
+.entry-page {
+  position: relative; color: var(--sepia); padding: 56px 64px 40px;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(140, 98, 50, .16), transparent 26%),
+    radial-gradient(circle at 88% 70%, rgba(140, 98, 50, .14), transparent 30%),
+    radial-gradient(circle at 60% 40%, rgba(255, 250, 235, .5), transparent 55%),
+    var(--grain), var(--parch);
+  background-blend-mode: normal, normal, normal, multiply, normal;
+  box-shadow: inset 0 0 120px rgba(120, 80, 30, .35);
+}
+.entry-page::before {
+  content: ''; position: absolute; inset: 22px; pointer-events: none;
+  border: 1px solid var(--rule); outline: 1px solid var(--rule); outline-offset: -6px;
+}
+
+.entry-running {
+  display: flex; justify-content: space-between; gap: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--rule);
+  font-size: 10px; letter-spacing: .28em; text-transform: uppercase; color: var(--sepia-soft);
+}
+.entry-masthead { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 32px; padding: 36px 0 28px; border-bottom: 3px double var(--rule); }
+.entry-number { font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--burgundy); margin-bottom: 6px; }
+.entry-title {
+  font-family: "Playfair", var(--serif); font-weight: 500; text-transform: uppercase;
+  font-size: clamp(44px, 8.4vw, 118px); line-height: .92; letter-spacing: -.01em; color: var(--sepia);
+}
+.entry-subtitle { font-family: var(--serif); font-style: italic; font-size: clamp(20px, 2.2vw, 28px); color: var(--sepia-soft); margin-top: 14px; }
+.entry-compass { width: clamp(84px, 11vw, 140px); fill: none; stroke: var(--sepia); stroke-width: .8; opacity: .75; animation: spin 120s linear infinite; }
+.entry-compass .is-filled { fill: var(--sepia); stroke: none; }
+.entry-compass text { font: 600 9px var(--serif); fill: var(--burgundy); stroke: none; text-anchor: middle; }
+
+.entry-intro { display: grid; grid-template-columns: 1.15fr 1fr .9fr; gap: 40px; padding: 36px 0; }
+.entry-lead { font-family: var(--serif); font-size: 19px; line-height: 1.6; }
+.entry-lead::first-letter {
+  float: left; font-family: "Playfair", var(--serif); font-size: 74px; line-height: .8;
+  padding: 6px 10px 0 0; color: var(--burgundy);
+}
+.entry-facts { display: grid; gap: 14px; align-content: start; }
+.entry-fact { display: grid; grid-template-columns: 26px 1fr; gap: 4px 10px; padding-bottom: 12px; border-bottom: 1px dotted var(--rule); }
+.entry-fact::before { content: '✦'; grid-row: span 2; color: var(--gold); font-size: 14px; padding-top: 2px; }
+.entry-fact dt { font-size: 10px; letter-spacing: .24em; text-transform: uppercase; color: var(--sepia-soft); }
+.entry-fact dd { display: grid; gap: 2px; }
+.entry-fact strong { font-family: var(--serif); font-size: 22px; font-weight: 500; }
+.entry-fact span { font-size: 12px; line-height: 1.5; color: var(--sepia-soft); }
+.entry-plate, .entry-clip { position: relative; margin: 0; }
+.entry-plate img, .entry-clip img { filter: sepia(.35) contrast(1.05) saturate(.9); transition: filter .6s; }
+.entry-plate:hover img, .entry-clip:hover img { filter: none; }
+.entry-plate { aspect-ratio: 3 / 4; padding: 8px; background: #f6eedd; box-shadow: 0 10px 24px -12px rgba(58, 42, 29, .6); }
+.entry-plate figcaption, .entry-clip figcaption {
+  position: absolute; left: 8px; right: 8px; bottom: 8px; padding: 18px 10px 8px;
+  background: linear-gradient(transparent, rgba(30, 20, 12, .75)); color: #f4ede1;
+  font-family: var(--serif); font-style: italic; font-size: 13px;
+}
+
+.entry-tear {
+  height: 26px; margin: 8px -64px 28px;
+  background: linear-gradient(var(--parch-deep), var(--parch-deep)) center / 100% 2px no-repeat,
+    var(--alkhan) repeat-x center / 32px 18px;
+}
+.entry-section-label {
+  font-size: 11px; letter-spacing: .34em; text-transform: uppercase; color: var(--burgundy);
+  text-align: center; margin-bottom: 32px;
+}
+.entry-section-label::before, .entry-section-label::after { content: ' ── '; color: var(--gold); letter-spacing: 0; }
