@@ -5,6 +5,7 @@ import { setupRunwayScene } from "./runway-scene.js";
 import { renderCollection } from "./collection.js";
 import { setupBag, addToBag } from "./bag.js";
 import { setupFinder } from "./finder.js";
+import { renderHeritageEntry } from "./heritage-entry.js";
 
 const CHILD_CATEGORY = "Хүүхэд";
 const lookList = document.querySelector("[data-look-list]");
@@ -55,6 +56,7 @@ function startRunway(adultLooks) {
 
 async function start() {
   renderSiteChrome();
+  renderHeritageEntry(document.querySelector("[data-heritage-entry]"));
   setupBag();
   setupMotion();
   try {
